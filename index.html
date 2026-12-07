@@ -5,10 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Tushar Kumar Jha is a Python Developer and 2026 Computer Science graduate with software engineering and frontend experience."
+      content="Tushar Kumar Jha is a Python Developer and B.Tech Computer Science Engineering candidate graduating in 2026, with software engineering and frontend experience."
     />
     <meta name="theme-color" content="#0b0d0c" />
-    <title>Tushar Kumar Jha</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Tushar Kumar Jha — Python Developer" />
+    <meta
+      property="og:description"
+      content="Python Developer and B.Tech Computer Science Engineering candidate building useful, user-focused software with Python, SQL, and modern web technologies."
+    />
+    <meta property="og:url" content="https://tushar-jha-portfolio.onrender.com/" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="canonical" href="https://tushar-jha-portfolio.onrender.com/" />
+    <title>Tushar Kumar Jha — Python Developer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -21,6 +30,8 @@
     <script defer src="script.js"></script>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
     <div class="page-noise" aria-hidden="true"></div>
     <header class="site-header">
       <a class="brand" href="#home" aria-label="Tushar Kumar Jha home">
@@ -35,22 +46,25 @@
         <a href="#skills">Skills</a>
         <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
+        <a class="nav-resume" href="resume.html">Résumé <span aria-hidden="true">↗</span></a>
         <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
 
-    <main>
+    <main id="main-content">
       <section class="hero section-wrap" id="home">
         <div class="hero-copy">
           <p class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES · 2026 GRADUATE</p>
           <h1>Building thoughtful<br />software, <span>one line</span><br />at a time.</h1>
           <p class="hero-intro">
-            I’m <strong>Tushar Kumar Jha</strong> — a Python Developer and Computer Science graduate who
-            turns practical problems into clean, user-focused software.
+            I’m <strong>Tushar Kumar Jha</strong> — a Python Developer and B.Tech Computer Science
+            Engineering candidate graduating in May 2026 who turns practical problems into clean,
+            user-focused software.
           </p>
           <div class="hero-actions">
             <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
             <a class="button button-quiet" href="mailto:tusharjha388@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="resume.html">View résumé <span aria-hidden="true">↗</span></a>
           </div>
           <div class="hero-socials" aria-label="Profile links">
             <a href="https://github.com/TusharJha09" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
@@ -89,7 +103,7 @@
         <div class="hero-bottom">
           <span>SCROLL TO EXPLORE</span>
           <span class="scroll-line"></span>
-          <span>BASED IN INDIA</span>
+          <span>BASED IN JAIPUR, INDIA</span>
         </div>
       </section>
 
@@ -99,7 +113,8 @@
           <h2>Curious by nature.<br /><span>Engineer by choice.</span></h2>
           <div class="about-body">
             <p>
-              I’m a B.Tech Computer Science Engineering graduate (2026) with two software internships
+              I’m a B.Tech Computer Science Engineering candidate graduating in May 2026, with a CGPA
+              of 7.63/10 and two software internships
               across frontend development and software engineering. I enjoy working across the stack:
               writing Python and SQL, shaping APIs, and making the experience feel intuitive on every screen.
             </p>
@@ -114,7 +129,7 @@
         <div class="metrics">
           <div class="metric"><strong>02</strong><span>Software internships</span></div>
           <div class="metric"><strong>04</strong><span>Projects built</span></div>
-          <div class="metric"><strong>2026</strong><span>Computer Science graduate</span></div>
+          <div class="metric"><strong>2026</strong><span>Class of 2026</span></div>
           <div class="metric"><strong>∞</strong><span>Things left to learn</span></div>
         </div>
       </section>
@@ -191,8 +206,17 @@
           <h2>Ideas made<br /><span>into software.</span></h2>
           <p>A selection of projects where I explored useful problems and built end-to-end experiences.</p>
         </div>
+        <div class="project-toolbar">
+          <div class="project-filters" role="group" aria-label="Filter projects">
+            <button class="project-filter is-active" type="button" data-filter="all" aria-pressed="true">All work</button>
+            <button class="project-filter" type="button" data-filter="full-stack" aria-pressed="false">Full-stack</button>
+            <button class="project-filter" type="button" data-filter="frontend" aria-pressed="false">Frontend</button>
+            <button class="project-filter" type="button" data-filter="ai" aria-pressed="false">AI</button>
+          </div>
+          <p class="project-count" id="project-count" aria-live="polite">Showing 4 projects</p>
+        </div>
         <div class="project-grid">
-          <article class="project-card project-featured">
+          <article class="project-card project-featured" data-category="full-stack">
             <div class="project-top"><span class="project-number">01</span><span class="project-type">FULL-STACK · PHP</span></div>
             <div class="project-visual feedback-visual" aria-hidden="true">
               <div class="feedback-panel"><span class="panel-label">FEEDBACK OVERVIEW</span><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="panel-foot"><span>Responses</span><strong>+30%</strong></div></div>
@@ -202,10 +226,15 @@
               <h3>Feedback Management System</h3>
               <p>A full-stack app for submitting, tracking, and managing structured feedback, with role-based access and an admin analytics dashboard.</p>
               <div class="chips"><span>HTML & CSS</span><span>JavaScript</span><span>PHP</span><span>SQL</span></div>
+              <details class="project-details">
+                <summary>Project details</summary>
+                <p>Includes form validation, role-based authentication, admin analytics, and relational SQL storage for secure CRUD workflows.</p>
+                <a href="https://github.com/TusharJha09/Feedback-Management-System" target="_blank" rel="noopener noreferrer">View source on GitHub <span aria-hidden="true">↗</span></a>
+              </details>
               <div class="project-result"><span>OUTCOME</span><strong>~30% less manual feedback processing</strong></div>
             </div>
           </article>
-          <article class="project-card">
+          <article class="project-card" data-category="frontend">
             <div class="project-top"><span class="project-number">02</span><span class="project-type">E-COMMERCE · REACT</span></div>
             <div class="project-visual shop-visual" aria-hidden="true">
               <div class="shop-window"><div class="shop-nav"><span>SHOPAVER</span><span>☰</span></div><div class="shop-hero"><span>EVERYDAY<br />FINDS.</span><i></i></div><div class="shop-items"><i></i><i></i><i></i></div></div>
@@ -215,10 +244,14 @@
               <h3>Zyro.in & Shopaver</h3>
               <p>A scalable e-commerce frontend with dynamic product catalogs, cart state, and checkout flows, built for mobile-first browsing.</p>
               <div class="chips"><span>React.js</span><span>JavaScript</span><span>Tailwind CSS</span><span>Bootstrap</span></div>
+              <details class="project-details">
+                <summary>Project details</summary>
+                <p>Built 15+ reusable React components, then focused on technical SEO, analytics integration, and reducing unnecessary renders for faster interactions.</p>
+              </details>
               <div class="project-result"><span>FOCUS</span><strong>Reusable UI, SEO, and faster interactions</strong></div>
             </div>
           </article>
-          <article class="project-card">
+          <article class="project-card" data-category="ai">
             <div class="project-top"><span class="project-number">03</span><span class="project-type">AI · COMMERCE</span></div>
             <div class="project-visual wear-visual" aria-hidden="true">
               <div class="wear-card"><span>WEARVIBES <b>AI</b></span><div class="wear-garment"></div><small>FIND YOUR FIT</small></div>
@@ -229,10 +262,15 @@
               <h3>WearVibes AI</h3>
               <p>A responsive fashion storefront with catalog search, filters, product details, demo cart and wishlist, plus an AI virtual try-on demo.</p>
               <div class="chips"><span>React</span><span>Node.js</span><span>Express</span><span>Replicate</span></div>
+              <details class="project-details">
+                <summary>Project details</summary>
+                <p>The Express backend securely communicates with Replicate for try-on generation. Cart, wishlist, accounts, and checkout are demonstrations; AI images are visual simulations, not fit guarantees.</p>
+                <a href="https://github.com/TusharJha09/Wear-Vibes" target="_blank" rel="noopener noreferrer">View source on GitHub <span aria-hidden="true">↗</span></a>
+              </details>
               <div class="project-result"><span>NOTE</span><strong>Demo experience; AI previews are visual simulations</strong></div>
             </div>
           </article>
-          <article class="project-card">
+          <article class="project-card" data-category="full-stack">
             <div class="project-top"><span class="project-number">04</span><span class="project-type">FULL-STACK · VOICE-FIRST</span></div>
             <div class="project-visual kaam-visual" aria-hidden="true">
               <div class="kaam-phone"><div class="phone-notch"></div><span class="kaam-mark">काम सेतु</span><span class="kaam-sub">A better way to find work</span><div class="voice-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="voice-label">LISTENING IN HINDI</span><div class="job-pill">✦ &nbsp; Nearby jobs</div></div>
@@ -242,6 +280,11 @@
               <h3>Kaam Setu</h3>
               <p>A voice-first job bridge connecting workers with verified employers. Find and hear about jobs in Hindi, Hinglish, or English, apply in one tap, and call employers directly.</p>
               <div class="chips"><span>Full-stack web</span><span>Voice-first UX</span><span>Hindi / Hinglish</span></div>
+              <details class="project-details">
+                <summary>Project details</summary>
+                <p>Workers can speak or type a query, hear job details read aloud, and apply. Employers manage listings and applicants from a hiring dashboard.</p>
+                <a href="https://github.com/TusharJha09/kaam-setu" target="_blank" rel="noopener noreferrer">View source on GitHub <span aria-hidden="true">↗</span></a>
+              </details>
               <div class="project-result"><span>FOR</span><strong>Workers and employers across Bharat</strong></div>
             </div>
           </article>
@@ -252,8 +295,28 @@
         <div class="section-label"><span>05</span> THE FOUNDATION</div>
         <div class="education-card">
           <div class="education-symbol">✳</div>
-          <div><p class="eyebrow">EDUCATION</p><h2>B.Tech, Computer Science Engineering</h2><p>Graduate · 2026</p></div>
-          <a href="https://www.netacad.com/profile" target="_blank" rel="noreferrer" class="education-link">Cisco Networking Academy <span>↗</span></a>
+          <div>
+            <p class="eyebrow">EDUCATION · 2022–2026</p>
+            <h2>B.Tech, Computer Science Engineering</h2>
+            <p>Arya Institute of Engineering and Technology, Jaipur · CGPA 7.63/10</p>
+          </div>
+          <span class="education-link">Jaipur, Rajasthan</span>
+        </div>
+        <div class="credentials-grid">
+          <div class="credential-card">
+            <p class="eyebrow">SCHOOL EDUCATION</p>
+            <p><strong>Class XII</strong> · R.A.N. Public School · 2021–2022</p>
+            <p><strong>Class X</strong> · R.A.N. Public School · 2019–2020</p>
+          </div>
+          <div class="credential-card">
+            <p class="eyebrow">CERTIFICATIONS</p>
+            <p>Python Essentials 1 and 2 badges</p>
+            <p>Cybersecurity badges</p>
+            <p>AWS Cloud badge</p>
+            <p>Advanced C++ Training and Python Training · IIT Bombay</p>
+            <p>AIML for Geo Data Analysis · ISRO</p>
+            <p>HTML5 & CSS3 · Infosys</p>
+          </div>
         </div>
       </section>
 
@@ -264,7 +327,11 @@
         <h2>Let’s build<br /><span>something useful.</span></h2>
         <p class="contact-intro">If you’re working on a worthwhile problem, I’d love to hear about it. Let’s start a conversation.</p>
         <a class="button button-primary contact-button" href="mailto:tusharjha388@gmail.com">tusharjha388@gmail.com <span aria-hidden="true">↗</span></a>
+        <a class="contact-phone" href="tel:+918218168636">Call: +91 82181 68636</a>
+        <button class="copy-email" id="copy-email" type="button" data-email="tusharjha388@gmail.com">Copy email address</button>
+        <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
         <div class="contact-links">
+          <a href="resume.html">View résumé ↗</a>
           <a href="https://github.com/TusharJha09" target="_blank" rel="noreferrer">GitHub ↗</a>
           <a href="https://www.linkedin.com/in/tushar-jha-116874258/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
           <a href="https://leetcode.com/u/tusharjha388/" target="_blank" rel="noreferrer">LeetCode ↗</a>
@@ -278,5 +345,28 @@
       <p>Designed & built with curiosity by Tushar Kumar Jha</p>
       <a href="#home">BACK TO TOP ↑</a>
     </footer>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Tushar Kumar Jha",
+        "jobTitle": "Python Developer",
+        "url": "https://tushar-jha-portfolio.onrender.com/",
+        "email": "tusharjha388@gmail.com",
+        "telephone": "+91-82181-68636",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Jaipur",
+          "addressRegion": "Rajasthan",
+          "addressCountry": "IN"
+        },
+        "sameAs": [
+          "https://github.com/TusharJha09",
+          "https://www.linkedin.com/in/tushar-jha-116874258/",
+          "https://leetcode.com/u/tusharjha388/",
+          "https://www.netacad.com/profile"
+        ]
+      }
+    </script>
   </body>
 </html>
