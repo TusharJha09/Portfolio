@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Tushar Kumar Jha is a Python Developer and 2026 Computer Science graduate with software engineering and frontend experience."
+    />
+    <meta name="theme-color" content="#0b0d0c" />
+    <title>Tushar Kumar Jha</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="page-noise" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Tushar Kumar Jha home">
+        <span class="brand-mark">tj<span>.</span></span>
+        <span class="brand-name">Tushar Jha</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span class="sr-only">Toggle navigation</span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES · 2026 GRADUATE</p>
+          <h1>Building thoughtful<br />software, <span>one line</span><br />at a time.</h1>
+          <p class="hero-intro">
+            I’m <strong>Tushar Kumar Jha</strong> — a Python Developer and Computer Science graduate who
+            turns practical problems into clean, user-focused software.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+            <a class="button button-quiet" href="mailto:tusharjha388@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-socials" aria-label="Profile links">
+            <a href="https://github.com/TusharJha09" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+            <a href="https://www.linkedin.com/in/tushar-jha-116874258/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
+            <a href="https://leetcode.com/u/tusharjha388/" target="_blank" rel="noreferrer">LeetCode <span>↗</span></a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Python code illustration">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="code-window">
+            <div class="window-bar">
+              <div class="window-dots"><i></i><i></i><i></i></div>
+              <span>tushar.py</span>
+              <span class="window-language">PYTHON</span>
+            </div>
+            <div class="code-content" aria-hidden="true">
+              <div><span class="line-no">01</span><span class="code-purple">class</span> <span class="code-green">Developer</span>:</div>
+              <div><span class="line-no">02</span><span class="indent"></span><span class="code-purple">def</span> <span class="code-blue">__init__</span>(self):</div>
+              <div><span class="line-no">03</span><span class="indent double"></span>self.name = <span class="code-yellow">"Tushar"</span></div>
+              <div><span class="line-no">04</span><span class="indent double"></span>self.focus = <span class="code-yellow">"Python"</span></div>
+              <div><span class="line-no">05</span><span class="indent double"></span>self.mindset = <span class="code-yellow">"build & learn"</span></div>
+              <div class="code-gap"><span class="line-no">06</span></div>
+              <div><span class="line-no">07</span><span class="code-purple">def</span> <span class="code-blue">solve</span>(problem):</div>
+              <div><span class="line-no">08</span><span class="indent"></span><span class="code-purple">return</span> <span class="code-green">solution</span>.<span class="code-blue">ship</span>()</div>
+              <div class="code-cursor"><span class="line-no">09</span><span class="indent"></span><span class="cursor"></span></div>
+            </div>
+            <div class="window-footer"><span><span class="tiny-dot"></span> Ready to build</span><span>UTF-8&nbsp; · &nbsp;Python 3</span></div>
+          </div>
+          <div class="float-tag tag-python"><span>⌘</span> Python</div>
+          <div class="float-tag tag-grad"><span>✳</span> CS · 2026</div>
+          <span class="hero-spark spark-one">✳</span>
+          <span class="hero-spark spark-two">+</span>
+        </div>
+        <div class="hero-bottom">
+          <span>SCROLL TO EXPLORE</span>
+          <span class="scroll-line"></span>
+          <span>BASED IN INDIA</span>
+        </div>
+      </section>
+
+      <section class="about section-wrap section-pad" id="about">
+        <div class="section-label"><span>01</span> A LITTLE ABOUT ME</div>
+        <div class="about-grid">
+          <h2>Curious by nature.<br /><span>Engineer by choice.</span></h2>
+          <div class="about-body">
+            <p>
+              I’m a B.Tech Computer Science Engineering graduate (2026) with two software internships
+              across frontend development and software engineering. I enjoy working across the stack:
+              writing Python and SQL, shaping APIs, and making the experience feel intuitive on every screen.
+            </p>
+            <p>
+              I bring a solid foundation in data structures, debugging, testing, and the software
+              development lifecycle. I’m looking for a Python Developer or Software Engineer role where
+              I can keep learning and contribute to reliable, scalable products.
+            </p>
+            <a class="text-link" href="mailto:tusharjha388@gmail.com">Have a role in mind? Let’s connect <span>↗</span></a>
+          </div>
+        </div>
+        <div class="metrics">
+          <div class="metric"><strong>02</strong><span>Software internships</span></div>
+          <div class="metric"><strong>04</strong><span>Projects built</span></div>
+          <div class="metric"><strong>2026</strong><span>Computer Science graduate</span></div>
+          <div class="metric"><strong>∞</strong><span>Things left to learn</span></div>
+        </div>
+      </section>
+
+      <section class="skills section-wrap section-pad" id="skills">
+        <div class="section-label"><span>02</span> MY TOOLKIT</div>
+        <div class="section-heading">
+          <h2>Skills I bring<br /><span>to the table.</span></h2>
+          <p>A versatile toolkit for building, shipping, and improving software.</p>
+        </div>
+        <div class="skill-groups">
+          <article class="skill-card">
+            <span class="skill-index">01 / CORE</span>
+            <h3>Languages</h3>
+            <div class="chips"><span>Python</span><span>SQL</span><span>JavaScript ES6+</span><span>Java</span><span>PHP</span></div>
+          </article>
+          <article class="skill-card">
+            <span class="skill-index">02 / INTERFACE</span>
+            <h3>Frontend</h3>
+            <div class="chips"><span>React.js</span><span>HTML5</span><span>CSS3</span><span>Tailwind CSS</span><span>Bootstrap</span><span>Responsive design</span><span>Component architecture</span><span>Cross-browser compatibility</span><span>SEO</span></div>
+          </article>
+          <article class="skill-card">
+            <span class="skill-index">03 / SERVER</span>
+            <h3>Backend & data</h3>
+            <div class="chips"><span>REST APIs</span><span>Database integration</span><span>CRUD</span><span>SQL optimization</span></div>
+          </article>
+          <article class="skill-card">
+            <span class="skill-index">04 / WORKFLOW</span>
+            <h3>Engineering</h3>
+            <div class="chips"><span>Git & GitHub</span><span>Agile / SDLC</span><span>Unit testing</span><span>Debugging</span><span>Code reviews</span><span>DSA</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="experience section-wrap section-pad" id="experience">
+        <div class="section-label"><span>03</span> WHERE I’VE GROWN</div>
+        <div class="section-heading">
+          <h2>Experience that<br /><span>shaped my craft.</span></h2>
+          <p>Learning from real products, real teams, and the details that make software work.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date">JUN — AUG 2025</div>
+            <div class="timeline-content">
+              <div class="timeline-title"><h3>Frontend Web Development Intern</h3><span class="timeline-type">INTERNSHIP</span></div>
+              <p class="company">KGC Infotech Pvt. Ltd.</p>
+              <ul>
+                <li>Engineered 12+ responsive web pages and reusable UI components with React.js, JavaScript, HTML, and CSS.</li>
+                <li>Improved asset loading and rendering, reducing page load times by approximately 25%.</li>
+                <li>Collaborated through Git to ship features and resolve 20+ UI bugs across browsers and screen sizes.</li>
+              </ul>
+              <div class="chips timeline-chips"><span>React.js</span><span>JavaScript</span><span>CSS</span><span>Git</span></div>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">JUN — AUG 2024</div>
+            <div class="timeline-content">
+              <div class="timeline-title"><h3>Software Development Intern</h3><span class="timeline-type">INTERNSHIP</span></div>
+              <p class="company">IndiCorp Pvt. Ltd.</p>
+              <ul>
+                <li>Designed, coded, and tested 10+ modular software components using Python and Java in an Agile SDLC.</li>
+                <li>Authored and optimized SQL queries, improving data retrieval efficiency by approximately 20%.</li>
+                <li>Contributed to debugging, unit testing, code reviews, and end-to-end feature delivery with senior developers.</li>
+              </ul>
+              <div class="chips timeline-chips"><span>Python</span><span>Java</span><span>SQL</span><span>Agile</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="projects section-wrap section-pad" id="projects">
+        <div class="section-label"><span>04</span> SELECTED WORK</div>
+        <div class="section-heading projects-heading">
+          <h2>Ideas made<br /><span>into software.</span></h2>
+          <p>A selection of projects where I explored useful problems and built end-to-end experiences.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-featured">
+            <div class="project-top"><span class="project-number">01</span><span class="project-type">FULL-STACK · PHP</span></div>
+            <div class="project-visual feedback-visual" aria-hidden="true">
+              <div class="feedback-panel"><span class="panel-label">FEEDBACK OVERVIEW</span><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="panel-foot"><span>Responses</span><strong>+30%</strong></div></div>
+              <span class="visual-orbit">↗</span>
+            </div>
+            <div class="project-copy">
+              <h3>Feedback Management System</h3>
+              <p>A full-stack app for submitting, tracking, and managing structured feedback, with role-based access and an admin analytics dashboard.</p>
+              <div class="chips"><span>HTML & CSS</span><span>JavaScript</span><span>PHP</span><span>SQL</span></div>
+              <div class="project-result"><span>OUTCOME</span><strong>~30% less manual feedback processing</strong></div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">02</span><span class="project-type">E-COMMERCE · REACT</span></div>
+            <div class="project-visual shop-visual" aria-hidden="true">
+              <div class="shop-window"><div class="shop-nav"><span>SHOPAVER</span><span>☰</span></div><div class="shop-hero"><span>EVERYDAY<br />FINDS.</span><i></i></div><div class="shop-items"><i></i><i></i><i></i></div></div>
+              <span class="shop-badge">15+<small>REUSABLE<br />COMPONENTS</small></span>
+            </div>
+            <div class="project-copy">
+              <h3>Zyro.in & Shopaver</h3>
+              <p>A scalable e-commerce frontend with dynamic product catalogs, cart state, and checkout flows, built for mobile-first browsing.</p>
+              <div class="chips"><span>React.js</span><span>JavaScript</span><span>Tailwind CSS</span><span>Bootstrap</span></div>
+              <div class="project-result"><span>FOCUS</span><strong>Reusable UI, SEO, and faster interactions</strong></div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">03</span><span class="project-type">AI · COMMERCE</span></div>
+            <div class="project-visual wear-visual" aria-hidden="true">
+              <div class="wear-card"><span>WEARVIBES <b>AI</b></span><div class="wear-garment"></div><small>FIND YOUR FIT</small></div>
+              <div class="wear-spark">✳</div>
+              <div class="wear-caption">VIRTUAL TRY-ON <span>↗</span></div>
+            </div>
+            <div class="project-copy">
+              <h3>WearVibes AI</h3>
+              <p>A responsive fashion storefront with catalog search, filters, product details, demo cart and wishlist, plus an AI virtual try-on demo.</p>
+              <div class="chips"><span>React</span><span>Node.js</span><span>Express</span><span>Replicate</span></div>
+              <div class="project-result"><span>NOTE</span><strong>Demo experience; AI previews are visual simulations</strong></div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">04</span><span class="project-type">FULL-STACK · VOICE-FIRST</span></div>
+            <div class="project-visual kaam-visual" aria-hidden="true">
+              <div class="kaam-phone"><div class="phone-notch"></div><span class="kaam-mark">काम सेतु</span><span class="kaam-sub">A better way to find work</span><div class="voice-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="voice-label">LISTENING IN HINDI</span><div class="job-pill">✦ &nbsp; Nearby jobs</div></div>
+              <div class="kaam-orb">क</div>
+            </div>
+            <div class="project-copy">
+              <h3>Kaam Setu</h3>
+              <p>A voice-first job bridge connecting workers with verified employers. Find and hear about jobs in Hindi, Hinglish, or English, apply in one tap, and call employers directly.</p>
+              <div class="chips"><span>Full-stack web</span><span>Voice-first UX</span><span>Hindi / Hinglish</span></div>
+              <div class="project-result"><span>FOR</span><strong>Workers and employers across Bharat</strong></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="education section-wrap section-pad" id="education">
+        <div class="section-label"><span>05</span> THE FOUNDATION</div>
+        <div class="education-card">
+          <div class="education-symbol">✳</div>
+          <div><p class="eyebrow">EDUCATION</p><h2>B.Tech, Computer Science Engineering</h2><p>Graduate · 2026</p></div>
+          <a href="https://www.netacad.com/profile" target="_blank" rel="noreferrer" class="education-link">Cisco Networking Academy <span>↗</span></a>
+        </div>
+      </section>
+
+      <section class="contact section-wrap" id="contact">
+        <div class="contact-glow" aria-hidden="true"></div>
+        <div class="section-label"><span>06</span> YOUR NEXT TEAMMATE?</div>
+        <p class="eyebrow contact-eyebrow">OPEN TO PYTHON DEVELOPER & SOFTWARE ENGINEER ROLES</p>
+        <h2>Let’s build<br /><span>something useful.</span></h2>
+        <p class="contact-intro">If you’re working on a worthwhile problem, I’d love to hear about it. Let’s start a conversation.</p>
+        <a class="button button-primary contact-button" href="mailto:tusharjha388@gmail.com">tusharjha388@gmail.com <span aria-hidden="true">↗</span></a>
+        <div class="contact-links">
+          <a href="https://github.com/TusharJha09" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/tushar-jha-116874258/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="https://leetcode.com/u/tusharjha388/" target="_blank" rel="noreferrer">LeetCode ↗</a>
+          <a href="https://www.netacad.com/profile" target="_blank" rel="noreferrer">Cisco Networking Academy ↗</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-wrap">
+      <a class="brand" href="#home"><span class="brand-mark">tj<span>.</span></span></a>
+      <p>Designed & built with curiosity by Tushar Kumar Jha</p>
+      <a href="#home">BACK TO TOP ↑</a>
+    </footer>
+  </body>
+</html>
